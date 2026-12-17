@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 210" fill="none">
+  <defs>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#ffe269"/><stop offset="1" stop-color="#f6bb6b"/>
+    </linearGradient>
+    <g id="saguaro" fill="#112644">
+      <path d="M0 0l-1-90c0-9 11-9 11 0L9 0Z"/>
+      <path d="M4-28Q-18-30-18-44v-18c0-6 7-6 7 0v16q0 10 15 10Zm4-18q12 0 12-13v-13c0-5 7-5 7 0v14Q27-39 8-39Z"/>
+    </g>
+  </defs>
+  <circle cx="526" cy="124" r="90" fill="url(#sun)"/>
+  <g stroke="#ffe269" opacity=".34"><circle cx="526" cy="124" r="103"/><circle cx="526" cy="124" r="115"/></g>
+  <path d="M0 210l124-32 39-27 29 4 63-53 48 35 63-12 18-11 23 3 25-33 12 5 7-16 33 1 11 42 15 5 30 21 62-35 25-2 18-20 26 2 7-15 69-7 21 54 81 26 51 11v70Z" fill="#f6bb6b"/>
+  <path d="M0 210l118-17 86-31 34-6 23-17 36-2 20-32 14 1 5-19 55-2 9 48 40 7 52 29 82-31 12-10 21-3 20-14 27 1 36-19 15-46 40-1 8 23 21-2 19 54 107 35v54Z" fill="#bd5928"/>
+  <path d="M78 210l95-16 44-12 34-5 43-20 22-3 18-37 10-1 6-31 41 0-6 43 20 23 35 10 42 16 53-8 31-13 46-3 22-11 19-3 20-24 27 2 14-27 22-10 9-34 8 23 21-2 19 54 107 35v54Z" fill="#963f29"/>
+  <path d="M0 210l123-13 71-17 27-2 39 10 83-19 38-1 46 12 57 4 68 15 112-35 28-18 38-6 41-12 72-43 57-6v131Z" fill="#5a3030"/>
+  <path d="M0 210l93-12 85-2 41-5 53-15 31 4 85 22 64-1 63-13 40 1 140-25 60-24 145-16v86Z" fill="#112644"/>
+  <use href="#saguaro" transform="translate(753 148) scale(1.04)"/>
+  <use href="#saguaro" transform="translate(704 172) scale(.55)"/>
+  <use href="#saguaro" transform="translate(304 189) scale(.46)"/>
+</svg>

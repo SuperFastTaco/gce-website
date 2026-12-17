@@ -1,0 +1,171 @@
+/* Campaign typography and palette inherit the Academy's site.css. */
+.seminar-hero {
+  background: #ffe9cb url("assets/seminar/canyon.webp") center bottom / cover no-repeat;
+  text-align: center;
+  padding: clamp(50px, 4.4vw, 86px) 0 max(145px, 12.8vw);
+}
+.seminar-date {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-size: 16px;
+  letter-spacing: .135em;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #873717;
+}
+.seminar-hero h1 {
+  margin: 21px auto;
+  font-size: clamp(47px,5vw,82px);
+  letter-spacing: -.022em;
+  word-spacing: .015em;
+  line-height: 1.05;
+  font-weight: 700;
+  text-wrap: balance;
+}
+.seminar-hero h1 em {
+  display: block;
+  color: #983f1c;
+  font-weight: 550;
+}
+.seminar-hero p {
+  color: var(--navy2);
+  font-weight: 500;
+  font-size: clamp(19px,1.5vw,23px);
+  line-height: 1.42;
+  max-width: 60ch;
+  margin: 0 auto 26px;
+  text-wrap: balance;
+}
+.seminar-hero .btn {
+  padding: 15px 25px;
+  gap: 16px;
+  font-size: 18px;
+  box-shadow: 0 3px 9px #10234420;
+}
+.seminar-hero .btn:focus-visible {outline-color: var(--navy)}
+.ira-feature {background: white}
+.ira-feature h2,.seminar-agenda h2,.reserve h2 {letter-spacing:-.018em}
+.ira-feature .wrap,.seminar-agenda .wrap,.reserve .wrap {max-width: 1080px}
+.ira-feature .wrap {
+  display: grid;
+  align-items: center;
+  grid-template-columns: 1fr 1.04fr;
+  gap: 7%;
+  padding: 54px 0 58px;
+}
+.ira-feature h2 {
+  font-size: clamp(30px,2.65vw,40px);
+  margin-top: 11px;
+  text-wrap: balance;
+}
+.ira-feature p {
+  font-size: 19px;
+  line-height: 1.55;
+  text-wrap: pretty;
+}
+.seminar-agenda {background: var(--navy);color: white;padding: 52px 0 60px}
+.seminar-agenda h2,.reserve h2 {text-align: center;font-size: clamp(32px,2.8vw,44px)}
+.seminar-agenda h2 {color: white}
+.seminar-agenda ul {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  align-items: baseline;
+  gap: 24px 8%;
+  list-style: none;
+  padding: 0;
+  margin: 38px 0 0;
+}
+.seminar-agenda li {
+  padding-left: 38px;
+  background: url(assets/seminar/check-square.svg) left 1px / 24px 24px no-repeat;
+  font-size: 19px;
+  line-height: 1.4;
+  text-wrap: pretty;
+}
+.reserve {padding: 54px 0 62px;text-align: center;outline: none}
+.seminar-facts {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 0;
+  padding: 27px 0;
+  background: white;
+  margin: 32px auto 30px;
+  border-radius: 5px;
+  border: 1px solid var(--line);
+}
+.seminar-facts div {padding: 0 16px}
+.seminar-facts div+div {border-left: 1px solid var(--line)}
+.seminar-facts dt {
+  display: flex;
+  align-items:center;
+  justify-content:center;
+  gap: 10px;
+  font: 650 21px/1.25 Bitter, Georgia, serif;
+  color:var(--navy);
+}
+.seminar-facts dd {margin: 8px 0 0;color:var(--muted);font-size:18px}
+.reserve p {text-wrap: balance;max-width: 57ch;margin: auto;font-size: 19px}
+.call-actions {margin-top:22px;display: flex;align-items:center;justify-content:center;gap: 23px}
+.seminar-call.btn {background: var(--yellow);color:var(--navy2);border:1px solid #e6c24c;font-size:22px;gap:13px;padding:14px 25px}
+.seminar-call:hover {background:#ffda3d;border-color:#c8942b}
+.copy-number {
+  display:inline-flex;
+  gap:8px;
+  align-items:center;
+  background:transparent;
+  color:var(--navy);
+  padding: 12px 6px;
+  font:600 17px/1.35 "Source Sans 3", Arial, sans-serif;
+  cursor:pointer;
+  border:none;
+}
+.copy-number:hover {text-decoration:underline;text-underline-offset:4px}
+.reserve[data-after] .btn {margin-top:24px}
+.seminar-disclosure {border-top:1px solid #ffffff38;margin-top:24px;padding-top:22px;color:#cbd5e7;line-height:1.5;font-size:15px}
+@media(max-width:1020px) {
+  .seminar-hero {padding-bottom:145px}
+  .seminar-hero p {max-width:min(60ch,80%)}
+  .ira-feature .wrap {gap:5%}
+  .seminar-agenda ul {column-gap:5%}
+  .seminar-facts dt {font-size:19px}
+}
+@media(max-width:760px) {
+  .seminar-hero {background-image:url("assets/seminar/canyon-mobile.webp");padding:39px 0 max(139px,25vw)}
+  .seminar-hero h1 {font-size:clamp(35px,8.7vw,46px);line-height:1.075;margin:17px auto}
+  .seminar-hero h1 em {margin-top:3px}
+  .seminar-hero p {font-size:18px;max-width:39ch;margin-bottom:21px}
+  .seminar-date {font-size:14px;letter-spacing:.09em;gap:7px}
+  .seminar-date img {width:19px;height:19px}
+  .seminar-hero .btn {font-size:17px;padding:13px 21px}
+  .ira-feature .wrap {grid-template-columns:1fr;gap:18px;padding:38px 0 42px}
+  .ira-feature p,.seminar-agenda li,.reserve p {font-size:18px}
+  .ira-feature .wrap,.seminar-agenda .wrap,.reserve .wrap {width:min(100% - 44px,530px)}
+  .seminar-agenda,.reserve {padding:38px 0 40px}
+  .seminar-agenda h2 {text-align:left}
+  .seminar-agenda ul {grid-template-columns:1fr;row-gap:19px;margin-top:25px}
+  .seminar-agenda li {background-size:22px;padding-left:32px}
+  .seminar-facts {grid-template-columns:1fr;margin:24px auto;padding:0 19px;text-align:left}
+  .seminar-facts div {padding:18px 0 18px 39px;position:relative}
+  .seminar-facts dt {justify-content:flex-start;font-size:18px}
+  .seminar-facts dt img {position:absolute;left:0;top:19px;width:25px;height:25px}
+  .seminar-facts dd {margin-top:4px;font-size:17px}
+  .seminar-facts div+div {border-left:none;border-top:1px solid var(--line)}
+  .call-actions {flex-wrap:wrap;gap:6px 17px}
+  .seminar-call.btn {font-size:20px;padding:13px 20px}
+}
+@media(max-width:500px) {
+  .utility {font-size:12px;letter-spacing:0}
+  .utility .phone {gap:4px}
+  .call-actions {flex-direction:column}
+  .seminar-hero h1 {max-width:10.4em;font-size:clamp(34px,10.4vw,48px)}
+  .seminar-hero p {text-wrap:pretty}
+}
+@media(max-width:370px) {
+  .utility .phone svg {display:none}
+  .seminar-disclosure {font-size:14px}
+}
+@media(max-width:320px) {
+  .utility .seminar-community {display:none}
+}

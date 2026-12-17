@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Grand Canyon Education Academy//Workshops//EN
+BEGIN:VEVENT
+UID:f15636ee-2bd1-485e-a42a-707ff803b194@grandcanyonedu.com
+DTSTAMP:20261214T220000Z
+DTSTART:20270123T170000Z
+DTEND:20270123T183000Z
+SUMMARY:Maximizing Social Security
+LOCATION:Pecos Community Center\, Classroom 3\, 17010 S 48th St\, Phoenix
+ \, AZ 85048
+DESCRIPTION:With Arnie Weiner. Register at https://www.yoursvp.com/5f9e54
+ 9f-77ef-45cf-9dfb-6942f80da2e9
+URL:https://www.yoursvp.com/5f9e549f-77ef-45cf-9dfb-6942f80da2e9
+END:VEVENT
+END:VCALENDAR
